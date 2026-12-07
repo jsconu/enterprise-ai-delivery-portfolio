@@ -21,6 +21,10 @@ Early adopters submitted **205 ideas** through the program. The program estimate
 | Trend analysis | 2–3 hours | 5 minutes |
 | General ledger balancing | 2–3 hours | 5 minutes |
 
+## Claude skill for CX PMO tracking
+
+Built a Claude skill that automated **50–80% of the manual work** involved in tracking project status, schedules and risks for Paycor’s CX PMO.
+
 ## Measuring sustained adoption
 
 | Evidence from my work | What it tells me |
