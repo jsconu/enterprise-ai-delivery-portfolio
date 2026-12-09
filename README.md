@@ -1,6 +1,6 @@
 # Enterprise AI delivery portfolio
 
-**Justin Scoville, PMP** · Enterprise program management and AI enablement
+**Justin Scoville, PMP, PgMP** · Enterprise program management and AI enablement
 
 At Paycor, I recruited and trained 60 CX AI champions. Early adopters submitted 205 ideas, and the program estimated $150K in time savings against $51K in annual costs. As the founder of Ondatrace, I turned a recurring program-management problem into a product a hiring team can inspect. When two teams disagree about a launch date, what should an AI assistant tell the person responsible for the launch?
 
